@@ -1,0 +1,1 @@
+You are welcome to implement your own!  You are only required to provide a processor that implements the IProcessProfilerEvents interface.
