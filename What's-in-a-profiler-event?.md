@@ -17,4 +17,4 @@ You decide!  You may provide a bit mask of the following options when configurin
     }
 }
 ```
-Or, in the absence of a specification, the "Default" collection of data points is provided.
+Or, in the absence of a specification, the "Default" collection of data points is provided.  Profiler events are simply dictionaries that contain the key/value pairs as directed by the bit mask.
